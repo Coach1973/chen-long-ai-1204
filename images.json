@@ -1,0 +1,101 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "開場主視覺",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Warm gold watercolor and ink-line illustration, wide 16:9 landscape, rice-white background: a large golden ink taiji symbol slowly rotating in soft morning light, ice-blue glowing AI light dots scattered like stars, at the bottom a hot pot rising with warm orange steam, solemn yet warm atmosphere. Absolutely no text, no numbers, no letters, no watermark, no logo. Colors: rice white, morning gold, ice blue, warm orange.",
+    "caption": "開場主視覺背景：金色水墨太極、冰藍 AI 光點、底部火鍋暖霧",
+    "alt": "金色水墨太極在晨光中旋轉，冰藍光點灑落，底部一鍋火鍋升起暖橘蒸氣"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "痛點共鳴",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm gold watercolor and ink-line illustration, 4:3: a person seen from behind sitting at a wooden desk, a smartphone screen showing dense confusing lines of code and unfamiliar AI jargon, warm morning light coming through a window. Absolutely no readable text, no numbers, no letters, no watermark, no logo — the screen shows only abstract tangled lines. Colors: rice white, morning gold, ice blue, warm orange.",
+    "caption": "痛點共鳴：背對鏡頭的人看著滿是看不懂程式碼的手機，窗外晨光",
+    "alt": "一個人對著看不懂的手機發愁，窗外透進溫暖晨光"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/IMG-003.webp",
+    "section": "你會帶走什麼（玩音樂）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm gold watercolor and ink-line illustration, 4:3: a smartphone standing on a wooden table, golden musical notes flowing out of the screen like a stream of light, a cup of hot tea beside it, ice blue and morning gold intertwined. Absolutely no text, no numbers, no letters, no watermark, no logo. Colors: rice white, morning gold, ice blue, warm orange.",
+    "caption": "玩音樂：手機裡流出金色音符光流，旁邊一杯熱茶",
+    "alt": "音符化作金色光流從手機螢幕流淌出來"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/IMG-004.webp",
+    "section": "你會帶走什麼（做圖片）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm gold watercolor and ink-line illustration, 4:3: a smartphone screen showing a watercolor landscape painting taking shape, brushstrokes turning into golden ink lines flowing out of the screen onto rice paper on the desk. Absolutely no text, no numbers, no letters, no watermark, no logo. Colors: rice white, morning gold, ice blue, warm orange.",
+    "caption": "做圖片：手機裡的水彩山水畫成形，金色墨線流到宣紙上",
+    "alt": "手機裡的山水畫正成形，筆觸化作金墨流出螢幕"
+  },
+  {
+    "id": "IMG-005",
+    "file": "images/IMG-005.webp",
+    "section": "你會帶走什麼（做網站）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm gold watercolor and ink-line illustration, 4:3: a smartphone screen showing a clean bright simple webpage being assembled piece by piece, pale blue glowing dots and golden lines floating around it. Absolutely no text, no numbers, no letters, no watermark, no logo. Colors: rice white, morning gold, ice blue, warm orange.",
+    "caption": "做網站：手機上的網頁正一塊一塊組裝完成",
+    "alt": "簡潔明亮的網頁在手機上一塊一塊組裝完成"
+  },
+  {
+    "id": "IMG-006",
+    "file": "images/IMG-006.webp",
+    "section": "你會帶走什麼（姓名學）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm gold watercolor and ink-line illustration, 4:3: a calligraphy brush writing one large Chinese character on rice paper, the brush tip dragging a golden ink trail, faint taiji and bagua line patterns in the background, morning light falling across the paper. Absolutely no numbers, no watermark, no logo. Colors: rice white, morning gold, ice blue, warm orange.",
+    "caption": "姓名學：毛筆在宣紙上寫下一個大字，金色墨痕，背景淡淡太極八卦",
+    "alt": "毛筆寫下大字，筆尖拖出金色墨痕"
+  },
+  {
+    "id": "IMG-007",
+    "file": "images/IMG-007.webp",
+    "section": "課程流程",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Warm gold watercolor and ink-line illustration, wide 16:9: inside a warm lecture hall, a speaker seen from behind standing on a stage facing a full audience, morning light streaming through windows, silhouettes of audience members raising their hands to interact. Absolutely no text, no numbers, no letters, no watermark, no logo. Colors: rice white, morning gold, ice blue, warm orange.",
+    "caption": "現場互動：講者背對鏡頭面對滿場聽眾，晨光灑進講堂",
+    "alt": "溫暖講堂裡講者面對滿場聽眾，聽眾舉手互動"
+  },
+  {
+    "id": "IMG-008",
+    "file": "images/IMG-008.webp",
+    "section": "你會帶走什麼（抽獎）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm gold watercolor and ink-line illustration, 4:3: a golden ribbon gift box and a fortune stick container on a table covered with a rice-white tablecloth, warm orange lamplight and golden light dots, festive and warm. Absolutely no text, no numbers, no letters, no watermark, no logo. Colors: rice white, morning gold, ice blue, warm orange.",
+    "caption": "抽獎氛圍：金緞帶禮物盒與幸運籤筒在米白桌布上，暖橘燈光",
+    "alt": "金色禮物盒與籤筒，喜氣又溫暖"
+  },
+  {
+    "id": "IMG-009",
+    "file": "images/IMG-009.webp",
+    "section": "你會帶走什麼（上課三免）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm gold watercolor and ink-line illustration, 4:3, minimalist: a single smartphone standing alone on a clean bright wooden table, faint shadows of a computer, code lines and heavy books dissolving in the background, only a cup of hot tea and morning light remain. Absolutely no text, no numbers, no letters, no watermark, no logo. Colors: rice white, morning gold, ice blue, warm orange.",
+    "caption": "上課三免：只有一支手機立在木桌上，電腦與書本的影子淡淡消散",
+    "alt": "一支手機、一杯熱茶、晨光，極簡"
+  }
+]
